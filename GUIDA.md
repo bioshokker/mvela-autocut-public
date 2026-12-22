@@ -2,11 +2,11 @@
 
 [Home](README.md) · [Novità della beta](CHANGELOG.md)
 
-**Beta 0.12.6 in preparazione.** Il programma di installazione non è ancora disponibile al pubblico. Per seguire le uscite, apri la sezione **Releases** di questo repository.
+**[Scarica Mvela 0.12.7 beta per Windows](https://github.com/bioshokker/mvela-autocut-public/releases/tag/v0.12.7-beta)** · Test personali e professionali gratuiti, senza abbonamento a Mvela. Premiere Pro è richiesto separatamente. Le API esterne sono facoltative e possono avere costi. Per seguire le uscite, apri la sezione **Releases** di questo repository.
 
 ## Prima prova
 
-1. Quando sarà pubblicata una versione, cerca Mvela-Setup.exe sotto **Releases → Assets**. Gli archivi automatici del repository contengono la documentazione.
+1. Cerca Mvela-Setup.exe sotto **Releases → Assets**. Gli archivi automatici del repository contengono la documentazione.
 2. Chiudi Premiere Pro e avvia il setup su Windows a 64 bit. Scegli i componenti e controlla lo spazio richiesto dai modelli facoltativi.
 3. Apri una copia di un progetto di prova in Premiere Pro 2027. Seleziona **Finestra → Estensioni → Mvela Autocut**.
 4. In **Silenzi**, imposta In e Out su circa 30 secondi di parlato. Scegli la traccia della voce e premi **Analizza**. Verifica la forma d’onda e le pause proposte.

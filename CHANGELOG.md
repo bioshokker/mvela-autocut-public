@@ -2,6 +2,11 @@
 
 [Home](README.md) · [Guida italiana](GUIDA.md)
 
+## [0.12.7 · Public beta](https://github.com/bioshokker/mvela-autocut-public/releases/tag/v0.12.7-beta)
+
+- Italian and English beta license, privacy notice and component information.
+- Free personal and professional testing. No Mvela subscription.
+
 ## 0.12.6 · Preview
 
 - Choose a direct cut or a safety copy when a later transition is present. Pauses overlapping transitions may still be excluded.
@@ -13,4 +18,4 @@
 
 Direct edits can leave partial changes if interrupted. Test on a duplicate project first. Check transitions and audio sync after ripple edits. AI suggestions can be incorrect, especially with unfamiliar names and noisy recordings.
 
-This page describes the development build. Public installers will be listed under Releases when available.
+See Releases for Windows builds and checksums.

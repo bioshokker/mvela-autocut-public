@@ -1,9 +1,9 @@
 <p align="center"><img src="Mvela.svg" width="84" alt="Mvela"></p>
 <h1 align="center">Mvela Autocut</h1>
 <p align="center">Editing tools for Adobe Premiere Pro 2027 on Windows</p>
-<p align="center"><b>Beta 0.12.6</b> · English / Italiano · <a href="GUIDA.md">Guida in italiano</a></p>
+<p align="center"><b>Beta 0.12.7</b> · English / Italiano · <a href="GUIDA.md">Guida in italiano</a></p>
 
-**Public beta status** · The installer is being prepared for release. No public download is available yet. Follow **Releases** for builds and use **Issues** to suggest a feature or report a problem.
+**[Download the Windows beta](https://github.com/bioshokker/mvela-autocut-public/releases/tag/v0.12.7-beta)** · Free for personal and professional testing. No Mvela subscription. Adobe Premiere Pro is required separately. External AI services may charge fees. Follow **Releases** for builds and use **Issues** to suggest a feature or report a problem.
 
 ## From the first cut to the final caption
 
@@ -16,7 +16,7 @@
 
 ## Test a build
 
-1. When a build is available, open **Releases**, read its notes and look for the Windows installer under **Assets**. The source archives on this page contain documentation only.
+1. Open **Releases**, read its notes and look for the Windows installer under **Assets**. The source archives on this page contain documentation only.
 2. Close Premiere Pro, run the installer and choose the components you need. Local AI models require additional disk space.
 3. Open a copy of a test project. Go to **Window → Extensions → Mvela Autocut**.
 4. Follow the [five-minute test](TESTING.md). Check audio sync and transitions before saving. Direct edits may require several undo operations.
